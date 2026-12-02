@@ -16,45 +16,33 @@ Plugin Antigravity lintas platform (Windows & Linux) untuk menjaga konsistensi g
 
 Prasyarat: Git dan [`uv`](https://docs.astral.sh/uv/) terpasang pada masing-masing laptop.
 
-### 1. Clone ke `~/agy-plugins/scientific-id-pack`
+Cukup *clone* repositori ini langsung ke direktori *plugins* Antigravity (`~/.gemini/config/plugins/scientific-id-pack`), tanpa perlu `plugins.json` atau *symlink*:
 
 **Windows (PowerShell):**
 ```powershell
-New-Item -ItemType Directory -Force "$HOME\agy-plugins" | Out-Null
-git clone https://github.com/karolyangqian/scientific-id-pack.git "$HOME\agy-plugins\scientific-id-pack"
+New-Item -ItemType Directory -Force "$HOME\.gemini\config\plugins" | Out-Null
+git clone https://github.com/karolyangqian/scientific-id-pack.git "$HOME\.gemini\config\plugins\scientific-id-pack"
 ```
 
 **Linux (Bash/Zsh):**
 ```bash
-mkdir -p ~/agy-plugins
-git clone https://github.com/karolyangqian/scientific-id-pack.git ~/agy-plugins/scientific-id-pack
+mkdir -p ~/.gemini/config/plugins
+git clone https://github.com/karolyangqian/scientific-id-pack.git ~/.gemini/config/plugins/scientific-id-pack
 ```
 
-### 2. Daftarkan di `~/.gemini/config/plugins.json` (Identik di Windows & Linux)
+Plugin langsung terdeteksi aktif oleh Antigravity.
 
-Buat atau tambahkan entri berikut pada `C:\Users\<user>\.gemini\config\plugins.json` (Windows) atau `~/.gemini/config/plugins.json` (Linux):
+### Sinkronisasi Pembaruan Leksikon Antar-Laptop
 
-```json
-{
-  "entries": [
-    {
-      "path": "~/agy-plugins"
-    }
-  ]
-}
-```
+Setiap kali leksikon (`universal-lexicon.json`) diperbarui lewat mode `learn`:
 
-### 3. Sinkronisasi Pembaruan Leksikon Antar-Laptop
-
-Setiap kali leksikon diperbarui lewat mode `learn`:
-
+**Di laptop yang baru mengedit (Windows / Linux):**
 ```bash
-cd ~/agy-plugins/scientific-id-pack
+cd ~/.gemini/config/plugins/scientific-id-pack
 git add -A && git commit -m "Update universal lexicon" && git push
 ```
 
-Lalu di laptop lain:
-
+**Di laptop lainnya:**
 ```bash
-cd ~/agy-plugins/scientific-id-pack && git pull
+cd ~/.gemini/config/plugins/scientific-id-pack && git pull
 ```
