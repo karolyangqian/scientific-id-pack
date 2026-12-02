@@ -1,0 +1,13 @@
+{
+  "name": "scientific-id-pack",
+  "displayName": "Scientific Indonesian Style & Audit",
+  "version": "1.0.0",
+  "description": "Consistent academic writing style, anti-calque CS/AI/Robotics terminology rules, two-pass semantic and deterministic auditing with highlighted PDF output, and a self-updating lexicon for Indonesian reports, proposals, theses, and papers.",
+  "author": "Karol Yangqian",
+  "repository": "https://github.com/karolyangqian/scientific-id-pack",
+  "suggestedPrompts": [
+    "Audit draft ini terhadap terminologi calque, inkonsistensi, dan EYD ilmiah lalu buat PDF highlighted",
+    "Tulis atau revisi bagian ini sesuai gaya penulisan ilmiah Indonesia CS/AI/Robotika",
+    "Tambahkan istilah baru dari revisi barusan ke leksikon universal skill"
+  ]
+}

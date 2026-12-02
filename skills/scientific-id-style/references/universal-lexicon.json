@@ -1,0 +1,277 @@
+{
+  "version": "1.0.0",
+  "domain": "Indonesian Academic Writing (CS, AI/ML, Control, Robotics)",
+  "rules": [
+    {
+      "id": "offline-luring",
+      "category": "T",
+      "avoid_patterns": ["luring", "daring"],
+      "preferred": "offline / online (italic)",
+      "pair_english": ["offline", "online"],
+      "reason": "Di bidang ML/robotika, offline vs online merujuk pada interaksi kalang tertutup dengan lingkungan, bukan koneksi jaringan telekomunikasi."
+    },
+    {
+      "id": "real-time",
+      "category": "T",
+      "avoid_patterns": ["waktu nyata"],
+      "preferred": "real-time (italic)",
+      "pair_english": ["real-time"],
+      "reason": "Gunakan real-time secara konsisten agar selaras dengan literatur kendali dan sistem tertanam."
+    },
+    {
+      "id": "digital-twin",
+      "category": "T",
+      "avoid_patterns": ["kembaran digital"],
+      "preferred": "digital twin (italic)",
+      "pair_english": ["digital twin"],
+      "reason": "Terjemahan harfiah kembaran digital tidak lazim di literatur simulasi robotika."
+    },
+    {
+      "id": "loss-function",
+      "category": "T",
+      "avoid_patterns": ["fungsi kerugian", "kerugian idm", "tanpa kerugian", "suku kerugian"],
+      "preferred": "fungsi loss / loss (italic)",
+      "pair_english": ["loss"],
+      "reason": "Loss function bermakna fungsi objektif optimasi, bukan kerugian finansial/kerusakan."
+    },
+    {
+      "id": "cosine-similarity",
+      "category": "T",
+      "avoid_patterns": ["kemiripan kosinus"],
+      "preferred": "cosine similarity (italic)",
+      "pair_english": ["cosine similarity"],
+      "reason": "Nama metrik vektor standar ML/aljabar linear tidak lazim diterjemahkan."
+    },
+    {
+      "id": "spearman-correlation",
+      "category": "T",
+      "avoid_patterns": ["monotonisitas jarak sudut spearman", "korelasi monotonisitas spearman", "jarak sudut"],
+      "preferred": "Spearman rank correlation (italic)",
+      "pair_english": ["spearman"],
+      "reason": "Gunakan nama metrik baku Spearman rank correlation; hindari frasa 'jarak sudut' yang ambigu antara tikungan (corner) dan sudut rotasi (angle)."
+    },
+    {
+      "id": "interaction-ratio",
+      "category": "T",
+      "avoid_patterns": ["rasio interaksi"],
+      "preferred": "interaction ratio (italic)",
+      "pair_english": ["interaction ratio"],
+      "reason": "Metrik spesifik paper CWM; pertahankan bentuk Inggris agar terlacak ke literatur."
+    },
+    {
+      "id": "relative-risk",
+      "category": "T",
+      "avoid_patterns": ["risiko relatif"],
+      "preferred": "relative risk (italic)",
+      "pair_english": ["relative risk"],
+      "reason": "Metrik evaluasi komparatif; pertahankan bentuk Inggris."
+    },
+    {
+      "id": "idm-accuracy",
+      "category": "T",
+      "avoid_patterns": ["akurasi aksi idm", "akurasi idm"],
+      "preferred": "IDM action accuracy / IDM accuracy (italic)",
+      "pair_english": ["idm action accuracy", "idm accuracy"],
+      "reason": "Seragamkan penamaan metrik evaluasi IDM dalam bahasa Inggris."
+    },
+    {
+      "id": "success-rate",
+      "category": "I",
+      "avoid_patterns": ["tingkat keberhasilan"],
+      "preferred": "Success Rate (SR)",
+      "pair_english": ["success rate"],
+      "reason": "Jaga konsistensi antara narasi Bab II dan metrik SR di Bab I, III, dan tabel perbandingan."
+    },
+    {
+      "id": "least-squares",
+      "category": "T",
+      "avoid_patterns": ["regresi kuadrat terkecil"],
+      "preferred": "least-squares regression (italic)",
+      "pair_english": ["least-squares"],
+      "reason": "Metode statistik standar lebih jelas memakai least-squares regression."
+    },
+    {
+      "id": "differentiable",
+      "category": "T",
+      "avoid_patterns": ["secara terdiferensiasi", "terdiferensiasi"],
+      "preferred": "differentiable / optimasi berbasis gradien",
+      "pair_english": ["differentiable"],
+      "reason": "False friend: dalam KBBI terdiferensiasi berarti terbedakan, bukan differentiable dalam kalkulus/autodiff."
+    },
+    {
+      "id": "ml-paradigms",
+      "category": "T",
+      "avoid_patterns": [
+        "pembelajaran mendalam",
+        "pembelajaran imitasi",
+        "kebijakan imitasi",
+        "pembelajaran mesin",
+        "pembelajaran penguatan",
+        "imitation learning terawasi"
+      ],
+      "preferred": "deep learning / imitation learning / machine learning / reinforcement learning / supervised imitation learning (italic)",
+      "pair_english": ["deep learning", "imitation learning", "machine learning", "reinforcement learning"],
+      "reason": "Paradigma inti AI/ML jauh lebih konsisten dan natural dalam istilah Inggris aslinya."
+    },
+    {
+      "id": "recurrent-nn",
+      "category": "T",
+      "avoid_patterns": ["jaringan rekuren", "dinamika rekuren", "model rekuren"],
+      "preferred": "recurrent neural network / RNN / dinamika recurrent (italic)",
+      "pair_english": ["recurrent"],
+      "reason": "Kata rekuren terasa kaku ketika arsitektur lain memakai Transformer, VAE, dan flow matching."
+    },
+    {
+      "id": "neural-network",
+      "category": "T",
+      "avoid_patterns": ["model saraf prediktif", "jaringan saraf"],
+      "preferred": "neural predictive model / neural network (italic)",
+      "pair_english": ["neural network", "neural"],
+      "reason": "Terjemahan 'saraf' sering terdengar biologis pada konteks teknik informatika/robotika."
+    },
+    {
+      "id": "critic-model",
+      "category": "I",
+      "avoid_patterns": ["model kritikus", "model penilai terpisah", "model penilai"],
+      "preferred": "model critic (italic)",
+      "pair_english": ["critic"],
+      "reason": "Hindari mencampur 'model penilai'/'kritikus' dengan 'model critic' dalam dokumen yang sama."
+    },
+    {
+      "id": "conditioned-calque",
+      "category": "T",
+      "avoid_patterns": ["terkondisi tujuan", "terkondisi aksi", "pengondisian aksi"],
+      "preferred": "goal-conditioned / action-conditioned / action conditioning (italic)",
+      "pair_english": ["goal-conditioned", "action-conditioned", "action conditioning"],
+      "reason": "Terjemahan harfiah morfologi *-conditioned membuat kalimat kaku."
+    },
+    {
+      "id": "ema-target",
+      "category": "T",
+      "avoid_patterns": ["jaringan target ema"],
+      "preferred": "EMA target network (italic)",
+      "pair_english": ["ema target network"],
+      "reason": "Pasangan istilah dari stop-gradient; lebih natural memakai EMA target network."
+    },
+    {
+      "id": "sampling-calques",
+      "category": "T",
+      "avoid_patterns": ["sampling acak buta", "sampling terbobot"],
+      "preferred": "blind random sampling / weighted sampling (italic)",
+      "pair_english": ["blind random sampling", "weighted sampling"],
+      "reason": "Campuran setengah Inggris-Indonesia terasa janggal."
+    },
+    {
+      "id": "pretrained-frozen",
+      "category": "T",
+      "avoid_patterns": ["pralatih", "fitur berbobot tetap", "beku untuk kompensasi"],
+      "preferred": "pretrained (italic) / frozen features (italic) / yang dibekukan bobotnya",
+      "pair_english": ["pretrained", "frozen"],
+      "reason": "Kata 'pralatih' tidak lazim; gunakan pretrained atau 'yang dibekukan bobotnya' secara konsisten."
+    },
+    {
+      "id": "wheel-odometry",
+      "category": "I",
+      "avoid_patterns": ["odometri roda"],
+      "preferred": "wheel odometry (italic)",
+      "pair_english": ["wheel odometry", "wheel encoder"],
+      "reason": "Jaga konsistensi dengan istilah pasangan wheel encoder dan ekosistem ROS 2 (/odom)."
+    },
+    {
+      "id": "graph-compilation",
+      "category": "T",
+      "avoid_patterns": ["kompilasi graf", "bobot fp16 terkompilasi"],
+      "preferred": "graph compilation (italic) / torch.compile",
+      "pair_english": ["graph compilation", "torch.compile"],
+      "reason": "Mengacu ke kompilasi graf komputasi PyTorch, rawan rancu dengan teori/algoritma graf."
+    },
+    {
+      "id": "occupancy-grid",
+      "category": "T",
+      "avoid_patterns": ["peta okupansi"],
+      "preferred": "occupancy grid map (italic)",
+      "pair_english": ["occupancy grid"],
+      "reason": "Istilah baku ekosistem Nav2/SLAM."
+    },
+    {
+      "id": "mpc-naming",
+      "category": "I",
+      "avoid_patterns": ["kendali prediktif model"],
+      "preferred": "Model Predictive Control (MPC)",
+      "pair_english": ["model predictive control", "mpc"],
+      "reason": "Konsisten dengan pemakaian MPC/NMPC tanpa terjemahan panjang di bab lain."
+    },
+    {
+      "id": "graph-search",
+      "category": "T",
+      "avoid_patterns": ["pencarian graf"],
+      "preferred": "graph search (italic)",
+      "pair_english": ["graph search"],
+      "reason": "Nama algoritma pencarian lintasan standar."
+    },
+    {
+      "id": "programmatic-controller",
+      "category": "T",
+      "avoid_patterns": ["pengendali terprogram"],
+      "preferred": "programmatic controller (italic)",
+      "pair_english": ["programmatic controller"],
+      "reason": "Lebih spesifik dan jelas dalam konteks simulasi/evaluasi."
+    },
+    {
+      "id": "embedded-hardware",
+      "category": "T",
+      "avoid_patterns": ["komputer tertanam", "perangkat komputasi tertanam"],
+      "preferred": "embedded computer / perangkat komputasi embedded",
+      "pair_english": ["embedded"],
+      "reason": "Istilah embedded lebih langsung dipahami di bidang sistem tertanam & edge AI."
+    },
+    {
+      "id": "archaic-kakas",
+      "category": "T",
+      "avoid_patterns": ["kakas perangkat lunak", "kakas"],
+      "preferred": "perangkat lunak pendukung / software stack",
+      "pair_english": ["software stack"],
+      "reason": "Kata 'kakas' terdengar arkais bagi mayoritas pembaca modern."
+    },
+    {
+      "id": "steady-state",
+      "category": "T",
+      "avoid_patterns": ["keadaan tunak"],
+      "preferred": "steady-state (italic)",
+      "pair_english": ["steady-state"],
+      "reason": "Istilah steady-state lebih langsung dikenali daripada keadaan tunak."
+    },
+    {
+      "id": "disturbance-observer",
+      "category": "I",
+      "avoid_patterns": ["pengamat gangguan"],
+      "preferred": "disturbance observer (italic) / disturbance-observer-based control",
+      "pair_english": ["disturbance observer"],
+      "reason": "Selaraskan dengan istilah kontrol modern di sekitarnya (offset-free MPC, residual reuse, EKF)."
+    },
+    {
+      "id": "ros2-node-driver",
+      "category": "T",
+      "avoid_patterns": ["simpul mekanisme", "simpul ros", "penggerak sensor", "aliran kedalaman", "bingkai"],
+      "preferred": "ROS 2 node / ROS 2 topic / driver sensor / depth stream / frame (italic)",
+      "pair_english": ["node", "driver", "depth stream", "frame"],
+      "reason": "Terjemahan harfiah kata ROS 2 dan visi komputer (simpul, penggerak, aliran, bingkai) memutus konteks teknis."
+    },
+    {
+      "id": "pid-loop",
+      "category": "K",
+      "avoid_patterns": ["kalang dalam pid", "lingkar tertutup", "lingkar dalam", "perisai keselamatan", "perisai penghenti"],
+      "preferred": "kalang kendali PID / kalang tertutup / lapisan pengaman / mekanisme penghenti darurat",
+      "pair_english": ["closed-loop"],
+      "reason": "Gunakan istilah kendali Indonesia yang konsisten sesuai style constitution."
+    },
+    {
+      "id": "edge-misc",
+      "category": "T",
+      "avoid_patterns": ["anggaran edge", "lanskap biaya datar", "penjahitan lintasan", "komitmen prefiks", "komitmen prefix", "pemangkasan batas empiris", "empirical bound clipping", "euklidean", "mengodekan", "mendekode", "kontrafaktual"],
+      "preferred": "perangkat edge / fungsi biaya yang datar / trajectory stitching / commit width / percentile clipping / Euclidean / menerapkan encoding / melakukan decoding / counterfactual",
+      "pair_english": [],
+      "reason": "Keputusan kosakata baku hasil audit proposal."
+    }
+  ]
+}
